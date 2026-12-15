@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: crgimenes/clang_filo
-          ref: 3627a806d1173c0cde4cb875a8230033f810164f
+          ref: cf85dfb03a60f8aeda061f39071d0a0685b52cad
           path: clang_filo
       - uses: actions/checkout@v7
         with:
@@ -64,7 +64,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: crgimenes/clang_filo
-          ref: 3627a806d1173c0cde4cb875a8230033f810164f
+          ref: cf85dfb03a60f8aeda061f39071d0a0685b52cad
           path: clang_filo
       - uses: actions/checkout@v7
         with:
@@ -97,7 +97,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: crgimenes/clang_filo
-          ref: 3627a806d1173c0cde4cb875a8230033f810164f
+          ref: cf85dfb03a60f8aeda061f39071d0a0685b52cad
           path: clang_filo
       - uses: actions/checkout@v7
         with:
@@ -135,7 +135,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: crgimenes/clang_filo
-          ref: 3627a806d1173c0cde4cb875a8230033f810164f
+          ref: cf85dfb03a60f8aeda061f39071d0a0685b52cad
           path: clang_filo
       - uses: actions/checkout@v7
         with:
@@ -174,7 +174,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: crgimenes/clang_filo
-          ref: 3627a806d1173c0cde4cb875a8230033f810164f
+          ref: cf85dfb03a60f8aeda061f39071d0a0685b52cad
           path: clang_filo
       - uses: actions/checkout@v7
         with:
